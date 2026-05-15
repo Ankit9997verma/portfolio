@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--=============== FAVICON ===============-->
+  <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+  <!--=============== REMIXICONS ===============-->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.0.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!--=============== CSS ===============-->
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <title>Responsive portfolio website - Bedimcode</title>
+</head>
+<body>
+  <!--==================== HEADER ====================-->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">Patrick</a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#home" class="nav__link active-link"><i class="ri-home-line nav__icon"></i>Home</a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link"><i class="ri-user-line nav__icon"></i>About</a>
+          </li>
+          <li class="nav__item">
+            <a href="#services" class="nav__link"><i class="ri-briefcase-line nav__icon"></i>Services</a>
+          </li>
+          <li class="nav__item">
+            <a href="#projects" class="nav__link"><i class="ri-stack-line nav__icon"></i>Projects</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link"><i class="ri-mail-line nav__icon"></i>Contact</a>
+          </li>
+        </ul>
+        <i class="ri-close-line nav__close" id="nav-close"></i>
+      </div>
+
+      <div class="nav__toggle" id="nav-toggle">
+        <i class="ri-menu-line"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!--==================== MAIN ====================-->
+  <main class="main">
+    <!--==================== HOME ====================-->
+    <section class="home section" id="home">
+      <div class="home__container container grid">
+        <div class="home__data">
+          <span class="home__greeting">Hello, I'm</span>
+          <h1 class="home__name">Ankit Verma</h1>
+          <h3 class="home__profession">B.Tech CSE | Frontend Developer</h3>
+          <p class="home__description">I build responsive, modern websites and demo apps using HTML, CSS, JavaScript, and real deployment workflows.</p>
+          <div class="home__buttons">
+            <a href="#contact" class="button button--flex">Contact Me <i class="ri-arrow-right-line button__icon"></i></a>
+            <a href="#projects" class="button button--ghost">See Projects</a>
+          </div>
+        </div>
+
+        <div class="home__img">
+          <img src="assets/img/perfil.png" alt="Profile picture" class="home__profile">
+        </div>
+      </div>
+    </section>
+
+    <!--==================== ABOUT ====================-->
+    <section class="about section" id="about">
+      <div class="about__container container grid">
+        <div class="about__data">
+          <span class="section__subtitle">About Me</span>
+          <h2 class="section__title">I am Ankit Verma, a B.Tech CSE student building useful web apps.</h2>
+          <p class="about__description">I enjoy developing responsive websites and deployment-ready demos using modern front-end techniques.</p>
+
+          <div class="about__info grid">
+            <div class="about__box">
+              <i class="ri-award-line about__icon"></i>
+              <h3 class="about__title">Education</h3>
+              <span class="about__subtitle">B.Tech in Computer Science</span>
+            </div>
+            <div class="about__box">
+              <i class="ri-user-3-line about__icon"></i>
+              <h3 class="about__title">Availability</h3>
+              <span class="about__subtitle">Open for web development projects</span>
+            </div>
+            <div class="about__box">
+              <i class="ri-folder-4-line about__icon"></i>
+              <h3 class="about__title">Projects</h3>
+              <span class="about__subtitle">AI builder and chat app demos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__img">
+          <img src="assets/img/blob.svg" alt="Decorative blob">
+        </div>
+      </div>
+    </section>
+
+    <!--==================== SERVICES ====================-->
+    <section class="services section" id="services">
+      <span class="section__subtitle">What I Offer</span>
+      <h2 class="section__title">Services</h2>
+
+      <div class="services__container container grid">
+        <div class="services__card">
+          <i class="ri-code-line services__icon"></i>
+          <h3 class="services__title">Web Development</h3>
+          <p class="services__description">Custom responsive websites built with HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="services__card">
+          <i class="ri-brush-line services__icon"></i>
+          <h3 class="services__title">UI/UX Design</h3>
+          <p class="services__description">Interfaces that look great and deliver an intuitive user experience.</p>
+        </div>
+        <div class="services__card">
+          <i class="ri-smartphone-line services__icon"></i>
+          <h3 class="services__title">Responsive Design</h3>
+          <p class="services__description">Mobile-first layouts that adapt smoothly across all screen sizes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--==================== PROJECTS ====================-->
+    <section class="projects section" id="projects">
+      <span class="section__subtitle">Portfolio</span>
+      <h2 class="section__title">Latest Projects</h2>
+
+      <div class="projects__container container grid">
+        <article class="projects__card">
+          <img src="assets/img/project-img-1.jpg" alt="AI Website Builder" class="projects__img">
+          <h3 class="projects__title">AI Website Builder</h3>
+          <p class="projects__description">A website builder demo deployed on Render, with GitHub source code.</p>
+          <a href="https://aiwebsitebuilder-1-t68i.onrender.com" target="_blank" class="button button--ghost">Live Site</a>
+          <a href="https://github.com/Ankit9997verma/AIWebsiteBuilder" target="_blank" class="button button--ghost">GitHub</a>
+        </article>
+        <article class="projects__card">
+          <img src="assets/img/project-img-2.jpg" alt="Chat App" class="projects__img">
+          <h3 class="projects__title">Chat App</h3>
+          <p class="projects__description">A real-time chat application deployed on Vercel with a login-enabled interface.</p>
+          <a href="https://chat-app-zeta-kohl.vercel.app/login" target="_blank" class="button button--ghost">Live Site</a>
+          <a href="https://github.com/Ankit9997verma/chatApp" target="_blank" class="button button--ghost">GitHub</a>
+        </article>
+        <article class="projects__card">
+          <img src="assets/img/project-img-3.jpg" alt="Portfolio Showcase" class="projects__img">
+          <h3 class="projects__title">Personal Portfolio</h3>
+          <p class="projects__description">A responsive portfolio website showcasing skills, services, and contact information.</p>
+        </article>
+      </div>
+    </section>
+
+    <!--==================== CONTACT ====================-->
+    <section class="contact section" id="contact">
+      <span class="section__subtitle">Get In Touch</span>
+      <h2 class="section__title">Contact Me</h2>
+
+      <div class="contact__container container grid">
+        <div class="contact__information">
+          <div class="contact__card">
+            <i class="ri-mail-line contact__icon"></i>
+            <h3 class="contact__title">Email</h3>
+            <span class="contact__subtitle">ankit@example.com</span>
+          </div>
+          <div class="contact__card">
+            <i class="ri-smartphone-line contact__icon"></i>
+            <h3 class="contact__title">Phone</h3>
+            <span class="contact__subtitle">+123 456 7890</span>
+          </div>
+        </div>
+
+        <form class="contact__form" action="mailto:patrick@example.com" method="post" encType="text/plain">
+          <input type="text" name="name" placeholder="Your Name" class="contact__input" required>
+          <input type="email" name="email" placeholder="Your Email" class="contact__input" required>
+          <textarea name="message" rows="5" placeholder="Your Message" class="contact__input" required></textarea>
+          <button type="submit" class="button button--flex">Send Message <i class="ri-send-plane-line button__icon"></i></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!--==================== FOOTER ====================-->
+  <footer class="footer">
+    <div class="footer__container container">
+      <p class="footer__copy">&#169; 2026 Ankit Verma. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!--========== SCROLL UP ==========-->
+  <a href="#home" class="scrollup" id="scroll-up"><i class="ri-arrow-up-line scrollup__icon"></i></a>
+
+  <!--=============== SCROLLREVEAL ===============-->
+  <script src="assets/js/scrollreveal.min.js"></script>
+
+  <!--=============== MAIN JS ===============-->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
